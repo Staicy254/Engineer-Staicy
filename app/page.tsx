@@ -53,28 +53,28 @@ export default function Portfolio() {
 
   const projects = [
     {
-      title: "E-Commerce Platform",
-      description: "Full-stack e-commerce solution with React, Node.js, and Stripe integration",
+      title: "Foundation Shade Match",
+      description: "A system that uses face complexion to match foundation with React, Node.js, and Next.js",
       image: "/modern-ecommerce-interface.png",
       github: "https://github.com",
       demo: "https://demo.com",
-      tech: ["React", "Node.js", "MongoDB", "Stripe"],
+      tech: ["React", "Node.js", "Next.js", "C"],
     },
     {
-      title: "Task Management App",
-      description: "Collaborative task management tool with real-time updates and team features",
+      title: "Document Weaver Hub",
+      description: "Google docs lite version",
       image: "/clean-task-management-dashboard.jpg",
-      github: "https://github.com",
+      github: "https://github.com/Staicy254/document-weaver-hub",
       demo: "https://demo.com",
-      tech: ["Next.js", "TypeScript", "PostgreSQL", "Socket.io"],
+      tech: ["React", "TypeScript", "Tailwind", "Vite"],
     },
     {
-      title: "Weather Dashboard",
-      description: "Interactive weather dashboard with data visualization and forecasting",
+      title: "Python Webcam Face Recognition",
+      description: "Interactive face recognition webcam",
       image: "/weather-dashboard.png",
-      github: "https://github.com",
+      github: "https://github.com/Staicy254/Python-webcam_face-recognition",
       demo: "https://demo.com",
-      tech: ["React", "D3.js", "OpenWeather API", "Tailwind CSS"],
+      tech: ["Python"],
     },
   ]
 
